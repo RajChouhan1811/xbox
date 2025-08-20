@@ -1,0 +1,646 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: pointer;;
+   
+}
+
+body{
+    button{
+        transition: all 0.4s linear;    
+    }
+}
+.div{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.background-video {
+    position: static;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1; 
+  }
+nav{
+    position: absolute;
+    top: 0;
+    height: 100px;
+    background: transparent;
+    color: rgba(255, 254, 254, 0.963);
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+nav .nav-list{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    width: 60%;
+    justify-content: space-evenly;
+    margin-right: 7%;
+    cursor: pointer;
+   
+    li{
+        font-size: 1.1rem;
+    }
+    li img{
+        width:140px;
+    }
+}
+nav .nav-list2 {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    width: 33%;
+    justify-content: space-evenly;
+    cursor: pointer;
+
+    li{
+        font-size: 1.1rem;
+    }
+    li img{
+        width:50px;
+        border-radius: 50%;
+    }
+
+}
+.box1{
+    height: 29rem;
+    width: 29rem;
+    background: #141f1d93;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    position: absolute;
+    top: 150px;
+    left: 60px;
+    padding-inline: 20px;
+    span{
+        font-size: 1.3rem;
+        font-weight: 600;
+        background: #ece5e5;
+        color: rgb(0, 0, 0);
+        border-radius: 3px;
+    }
+    h1{
+        font-size: 2.7rem;
+        font-weight: 600;
+        color: #ece5e5;
+    }
+    p{
+        font-size: 1.1rem;
+        font-weight: 400;
+        color: #ece5e5;
+        text-align: center;
+    }
+    h2{
+        font-size: 1.7rem;
+        font-weight: 600;
+        color: #ece5e5;
+    }
+}
+.box1 .btn{
+    display: flex;
+    align-self: center;
+    gap: 30px;
+}
+.box1 .btn button:first-child{
+    background: #2d9d0a;
+    color: black;
+    padding: 5px 30px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.box1 .btn button:last-child{
+    background: #292a29;
+    color: rgb(254, 229, 229);
+    padding: 5px 30px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.div2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    height: 14rem;
+    width: 100%;
+    padding: 50px;
+
+}
+.div2 .bo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    justify-content: center;
+    
+    img{
+        width: 100px;
+        margin-bottom: 0.4rem;
+    }
+    h2{
+        text-transform: uppercase;
+        font-size: 1.2rem;
+        color: #056c21;
+        font-weight: 900;
+        transition: border 0.1s linear;
+    }
+}
+.div2 .bo:hover h2{
+    border-bottom: 3px solid #056c21;
+    cursor: pointer;;
+}
+.box{
+    height:100vh ;
+    width: 50%;
+    background-image: url(./assets/xbox1.jpg);
+    background-size: cover;
+background-position: center;    
+background-repeat: no-repeat;
+position: relative;
+}
+.box .bo1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    position: absolute;
+    top: 71%;
+    left: 6%;
+    color: white;
+    span{
+        width: 145px;
+        padding: 2px;
+        font-size: 1.3rem;
+        font-weight: 600;
+        background: #cfd209;
+        color: rgb(0, 0, 0);
+    }
+    h1{
+        font-size: 2.9rem;
+        font-weight: 600;
+    }
+    h3{
+        font-size: 1.3rem;
+        font-weight: 400;
+        text-align: center;
+    }
+
+
+    button{
+        background:transparent;
+        color: #ece5e5;
+        border: none;
+        height: 30px;
+        width: 200px;
+        padding: 5px 30px;
+        border-radius: 5px;
+        font-size: 1rem;
+        cursor: pointer;
+        align-self: self-start;position: relative;
+        left: -40px;
+        cursor: pointer;
+        font-weight: 800;
+    }
+}
+.box2{
+    position: absolute;
+    top: 57.3rem;
+    right: 0;
+    height:69vh ;
+    width: 50%;
+    background-color: #107C10;
+    display: flex;
+    align-items: center;
+    border: 2px solid white;
+    justify-content: center;
+    img{
+        height: 100%;
+        width: 50%;
+        object-fit: cover;
+    }
+}
+.box2 .bo2{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    padding-left: 30px;
+    h2{
+        font-size: 2.1rem;
+        font-weight: 600;
+        color: #ffffff;
+    }
+    h3{
+        font-size: 1.5rem;
+        font-weight: 400;
+        color: #ffffff;
+    }
+    button{
+        background:transparent;
+        color: #ece5e5;
+        border: none;
+        height: 30px;
+        width: 200px;
+        padding: 5px 30px;
+        border-radius: 5px;
+        font-size: 1rem;
+        cursor: pointer;
+        align-self: self-start;position: relative;
+        left: -40px;
+        cursor: pointer;
+        font-weight: 800;
+        text-transform: uppercase;
+    }
+}
+.box3{
+    height:69vh ;
+    width: 50%;
+    background-color: #107C10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+
+    img{
+        height: 100%;
+        width: 50%;
+        object-fit: cover;
+        align-self: start;
+    }
+}
+.box3 .bo3{
+    display: flex;
+    justify-content: space-between;
+
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 20px;
+    width: 50%;
+    h2{
+        font-size: 2.1rem;
+        font-weight: 600;
+        color: #ffffff;
+    }
+    h3{
+        font-size: 1.5rem;
+        font-weight: 400;
+        color: #ffffff;
+    }
+    button{
+        background:transparent;
+        color: #ece5e5;
+        border: none;
+        height: 30px;
+        padding: 5px 30px;
+        font-size: 1rem;
+        cursor: pointer;
+        position: relative;
+        left: -110px;
+        cursor: pointer;
+        font-weight: 800;
+        text-transform: uppercase;
+    }
+}
+.box4{
+    position: absolute;
+    top: 87.3rem;
+    right: 0;
+    height: 100vh;
+    width: 50%;
+    background-image: url(./assets/xbox3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 2px solid white;
+
+}
+.box4 .bo4{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    position: absolute;
+    top: 71%;
+    left: 6%;
+    color: white;
+    span{
+        width: 55px;
+        padding: 2px;
+        font-size: 1.3rem;
+        font-weight: 600;
+        background: #cfd209;
+        color: rgb(0, 0, 0);
+    }
+    h1{
+        font-size: 2.9rem;
+        font-weight: 600;
+    }
+    h3{
+        font-size: 1.3rem;
+        font-weight: 400;
+        text-align: center;
+    }
+
+
+    button{
+        background:transparent;
+        color: #ece5e5;
+        border: none;
+        height: 30px;
+        width: 200px;
+        padding: 5px 30px;
+        border-radius: 5px;
+        font-size: 1rem;
+        cursor: pointer;
+        align-self: self-start;position: relative;
+        left: -34px;
+        cursor: pointer;
+        font-weight: 800;
+    }
+}
+.box5{
+    height:69vh;
+    width: 50%;
+    background-color: #107C10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+
+    img{
+        height: 100%;
+        width: 50%;
+    }
+}
+.bo5{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+        gap: 30px;
+    color: white;
+    span{
+        margin-left: 50px;
+        width: 140px;
+        padding: 2px;
+        text-align: center;
+        font-size: 1rem;
+        font-weight: 600;
+        background: #cfd209;
+        color: rgb(0, 0, 0);
+    }
+    h1{
+        font-size: 2.3rem;
+        margin-left: 45px;
+        font-weight: 600;
+    }
+    h3{
+        font-size: 1.5rem;
+        font-weight: 400;
+        margin-left: 50px;
+    }
+
+
+    button{
+        background:transparent;
+        color: #ece5e5;
+        border: none;
+        height: 30px;
+        width: 200px;
+        padding: 5px 30px;
+        border-radius: 5px;
+        font-size: 1rem;
+        margin-left: 10px;
+        cursor: pointer;
+        font-weight: 800;
+    }
+}
+.no{
+    position: absolute;
+    right: 0;
+    top:130.9rem;
+    h1{
+        font-size: 2.3rem;
+        font-weight: 600;
+        color: #ffffff;
+    }
+}
+.box6{
+    background-image: url(./assets/xbox7.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+    display: flex;
+    border: 2px solid white;
+    
+}
+.box6 .bo6{
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    width: 50%;
+    color: white;
+    h4{
+        font-size: 1.5rem;
+        font-weight: 400;
+        margin-left: -300px;
+    }
+    button{
+        background:rgb(39, 142, 39);
+        color: #000000;
+        border: none;
+        height: 30px;
+        width: 200px;
+        padding: 5px 30px;
+        border-radius: 5px;
+        font-size: 1rem;
+        margin-left: -300px;
+        cursor: pointer;
+        font-weight: 800;
+    }
+}
+.no2{
+position: absolute;
+    right: 0;
+    top: 200rem;
+
+.bo5 span{
+width: 230px;
+padding: 2px;
+}
+}
+
+
+.no3{
+    .bo5{
+        height: 100%;
+        background-color: white;
+        color: black;
+    }
+
+}
+.box7{
+    background-image: url(./assets/xbox11.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 110vh;
+    width: 50%;
+    display: flex;
+    border: 2px solid white;
+    position: absolute;
+    right: 0;
+    top: 230rem;}
+
+
+    .bo7{
+        color: white;
+        position: absolute;
+        bottom: 8rem;
+        left: 4rem;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+
+
+        span{
+            width: 200px;
+            padding: 2px;
+            font-size: 1rem;
+            font-weight: 600;
+            background: #cfd209;
+            color: rgb(0, 0, 0);
+        }
+        h1{
+            font-size: 2.9rem;
+            font-weight: 600;
+        }
+        h3{
+            font-size: 1.5rem;
+            font-weight: 200;
+        }
+        button{
+        background:transparent;
+        color: #ece5e5;
+        border: none;
+        height: 30px;
+        width: 250px;
+        border-radius: 5px;
+        font-size: 1rem;
+        margin-left: -40px;
+        cursor: pointer;
+        font-weight: 800;
+    }
+}
+
+.box8{
+    position: absolute;
+    background-image: url(./assets/xbox12.jpg);
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 110vh;
+    width: 50%;
+}
+.no4{
+    position: absolute;
+    right: 0;
+    top: 277rem;
+    display: flex;
+    background: white;
+    .bo5{
+    color: black;
+        
+        span{
+            width: 210px;
+        }
+    }
+
+}
+.box9{
+    position: absolute;
+    top: 308rem;
+    width: 100%;
+    align-items: center;
+margin-left: 20px;
+    padding-block: 30px;
+}
+.box9 ul{
+    display: flex;
+    list-style: none;
+  width: 50%;
+    justify-content: space-evenly;  
+    align-items: center;
+    color: black;
+    font-size: 1.2rem;
+}
+body button:hover{
+    transform: scale(1.2);
+    padding: 5px 30px;
+    cursor: pointer;
+}
+footer{
+    position: absolute;
+    top: 313rem;
+    width: 100%;
+    height: 40vh;
+    background: #ded6d6;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+.box10{
+   position: relative;
+   left: -110px;
+    display: flex;
+    justify-content: space-evenly; 
+    
+}
+.box10 ul{
+    height: 20vh;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    flex-direction: column;
+    h3{
+        opacity: 0.6;
+    }
+    li{
+        opacity: 0.7;
+
+    }
+}
+.box11{
+    display: flex;
+
+    justify-content: space-evenly;
+    gap: 20px;
+
+}
+.box11 ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
